@@ -1,0 +1,15 @@
+package com.smart.entities;
+
+public class User {
+
+	private int id;
+	private String name;
+	private String mobno;
+	private String email;
+	private String password;
+	private String role;
+	private boolean enabled;
+	private String imageUrl;
+	Private String about;
+	
+}

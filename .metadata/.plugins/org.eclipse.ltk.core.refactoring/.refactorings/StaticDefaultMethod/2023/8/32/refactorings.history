@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;Com.StaticDefaultMethod&apos; to &apos;Vechile&apos;&#x0D;&#x0A;- Original project: &apos;StaticDefaultMethod&apos;&#x0D;&#x0A;- Original element: &apos;Com.StaticDefaultMethod&apos;&#x0D;&#x0A;- Renamed element: &apos;Com.Vechile&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;StaticDefaultMethod&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;Com{StaticDefaultMethod.java[StaticDefaultMethod" matchStrategy="1" name="Vechile" qualified="false" references="true" similarDeclarations="false" stamp="1691689473688" textual="false" version="1.0"/>
+</session>

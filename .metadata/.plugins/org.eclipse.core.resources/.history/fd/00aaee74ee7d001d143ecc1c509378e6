@@ -1,0 +1,52 @@
+package com.crud.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+@javax.persistence.Entity
+@Table(name = "pro")
+public class Product {
+
+	@Id
+	Long PrdouctID;
+	String ProductName;
+	String ProductCat;
+
+	public Product(Long prdouctID, String productName, String productCat) {
+		super();
+		PrdouctID = prdouctID;
+		ProductName = productName;
+		ProductCat = productCat;
+	}
+
+	public Long getPrdouctID() {
+		return PrdouctID;
+	}
+
+	public void setPrdouctID(Long prdouctID) {
+		PrdouctID = prdouctID;
+	}
+
+	public String getProductName() {
+		return ProductName;
+	}
+
+	public void setProductName(String productName) {
+		ProductName = productName;
+	}
+
+	public String getProductCat() {
+		return ProductCat;
+	}
+
+	public void setProductCat(String productCat) {
+		ProductCat = productCat;
+	}
+
+	/*
+	 * @Override public String toString() { return "Product [PrdouctID=" + PrdouctID
+	 * + ", ProductName=" + ProductName + ", ProductCat=" + ProductCat + "]"; }
+	 */
+
+}

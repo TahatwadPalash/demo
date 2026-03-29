@@ -1,0 +1,6 @@
+package com.log.controller;
+
+@RestController
+public class MainController {
+
+}

@@ -1,0 +1,48 @@
+package com.crud.controller;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.ResponseBody;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.crud.entity.Product;
+import com.crud.repo.ProductRepository;
+
+@RestController
+public class mainController {
+
+	@Autowired
+	public ProductRepository prouctRepository;
+
+	@RequestMapping("/view")
+	@ResponseBody
+	public String view() {
+		return "This is my view";
+
+	}
+
+	@RequestMapping("/ProductList")
+	public List<Product> GetProductList(){
+		List<Product> ProductList = this.prouctRepository.findAll();
+		return ProductList;
+		
+	}
+	
+	public Product GetProduct() {
+		
+	}
+	
+	
+	
+	@PostMapping("/AddProduct")
+	public Product addProuct(@RequestBody Product product) {
+		Product pro = prouctRepository.save(product);
+		return pro;
+
+	}
+
+}

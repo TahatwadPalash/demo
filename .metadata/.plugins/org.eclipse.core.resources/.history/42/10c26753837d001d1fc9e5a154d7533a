@@ -1,0 +1,20 @@
+package com.crud.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.crud.repo.ProductRepository;
+
+@RestController
+public class mainController {
+	
+	@Autowired
+	public ProductRepository prouctRepository;
+	
+	public String view() {
+		return "This is my view";
+		
+	}
+	
+
+}

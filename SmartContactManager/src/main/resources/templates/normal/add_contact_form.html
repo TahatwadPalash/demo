@@ -1,0 +1,99 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="normal/base::layout(~{::section})">
+
+<head>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+
+<body>
+
+
+	<section>
+
+
+		<div id="login">
+			<h3 class="text-center text-white pt-5">Add Contact Form</h3>
+
+			<div class="container">
+				<div id="login-row" class="row justify-content-center align-items-center">
+					<div id="login-column" class="col-md-6">
+						<div id="login-box" class="col-md-12">
+							<form id="login-form" class="form" th:action="@{/user/process-contact}" th:object="${contact}" method="post">
+
+
+
+								<div class="form-group">
+									<label for="username" class="text-info"
+										style="color:white !important;">Name:</label><br>
+									<input type="text" name="name" id="name" class="form-control"
+										placeholder="Enter Your Name">
+								</div>
+
+								<div class="form-group">
+									<label for="username" class="text-info" style="color:white !important;">Nick
+										Name:</label><br>
+									<input type="text" name="secondName" id="secondName" class="form-control"
+										placeholder="Enter Your Nick Name">
+								</div>
+
+								<div class="form-group">
+									<label for="username" class="text-info" style="color:white !important;">Work
+										:</label><br>
+									<input type="text" name="work" id="work" class="form-control"
+										placeholder="Enter Your Work ">
+								</div>
+
+
+								<div class="form-group">
+									<label for="username" class="text-info" style="color:white !important;">Email
+										:</label><br>
+									<input type="email" name="email" id="email" class="form-control"
+										placeholder="Enter Your Email">
+								</div>
+
+								<div class="form-group">
+									<label for="username" class="text-info" style="color:white !important;">Phone No
+										:</label><br>
+									<input type="text" name="phone" id="phone" class="form-control"
+										placeholder="Enter Your Phone No ">
+								</div>
+
+								<div class="form-group">
+									<label for="username" class="text-info" style="color:white !important;">Image
+										:</label><br>
+									<input type="file" name="image" id="image" class="form-control"
+										placeholder="Add Your Image ">
+								</div>
+
+								<div class="form-group">
+									<label for="username" class="text-info" style="color:white !important;">Description
+										:</label><br>
+									<input type="textarea" name="description" id="description" class="form-control"
+										placeholder="Description">
+								</div>
+
+								<div class="text-center">
+									<button type="submit" class="btn btn-primary">Submit</button>
+
+									<button type="Reset" class="btn btn-primary">Reset</button>
+
+								</div>
+
+
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+
+
+<br>
+<br>
+
+	</section>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+package com.crud.entity;
+
+public class Product {
+	
+	int PrdouctID=0;
+	String ProductName;
+	String ProductCat;
+	
+	public Product(int prdouctID, String productName, String productCat) {
+		super();
+		PrdouctID = prdouctID;
+		ProductName = productName;
+		ProductCat = productCat;
+	}
+
+	public int getPrdouctID() {
+		return PrdouctID;
+	}
+
+	public void setPrdouctID(int prdouctID) {
+		PrdouctID = prdouctID;
+	}
+
+	public String getProductName() {
+		return ProductName;
+	}
+
+	public void setProductName(String productName) {
+		ProductName = productName;
+	}
+
+	public String getProductCat() {
+		return ProductCat;
+	}
+
+	public void setProductCat(String productCat) {
+		ProductCat = productCat;
+	}
+
+	@Override
+	public String toString() {
+		return "Product [PrdouctID=" + PrdouctID + ", ProductName=" + ProductName + ", ProductCat=" + ProductCat + "]";
+	}
+	
+	
+	
+	
+
+}

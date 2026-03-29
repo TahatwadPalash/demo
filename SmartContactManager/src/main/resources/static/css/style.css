@@ -1,0 +1,60 @@
+body{
+	background-color: skyblue !important;
+}
+.bg-primary{
+	background: #009688 ! important;
+}
+
+.banner{
+	width:100%;
+	height:93vh;
+	color:white;
+/*	background:url(../img/contactmanger.png);
+	background-size: cover;*/
+	background-color: #171717;
+}
+
+
+/*side Bar*/
+
+
+.sidebar{
+	width: 18%;
+	background-color: white;
+	height: 100%;
+	position: fixed;
+	padding-top: 45px;
+}
+
+.sidebar a{
+	display: block;
+	width: 100%;
+	text-decoration: none;
+	padding: 10px 25px;
+	color: gray;
+	}
+
+.sidebar a:hover{
+	background:coral;
+}
+
+
+.sidebar .divider{
+	height: 5px;
+	width: 100%;
+	margin-top: 10px;
+	background: blue;
+		
+}
+
+.sidebar .crossBtn{
+	position: absolute;
+	top:0;
+	right: 35px;
+	font-size: 36px;
+	cursor: pointer;
+}
+
+.content{
+	margin-left: 20%;
+}

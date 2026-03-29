@@ -1,0 +1,39 @@
+package com.stream.Student;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.stream.Stream;
+
+public class StudentMainClass {
+
+	public static void main(String[] args) {
+
+		List<Student> lt = new ArrayList<Student>();
+		Map<Integer, String> map = new HashMap<>();
+		Set<Student> set = new HashSet();
+
+		lt.add(new Student(1, "Geeks"));
+		lt.add(new Student(2, "For"));
+		lt.add(new Student(3, "Geeks"));
+
+		for (Student s : lt) {
+			System.out.println(s.getStudId() + " " + s.getStudName());
+			map.put(s.getStudId(), s.getStudName());
+			set.add(s);
+
+		}
+		
+		for (Student s : set) {
+			System.out.println("set " + s.StudId);
+		}
+
+		lt.stream().filter(sid -> sid.getStudId() == 1).forEach(mm -> System.out.println("map " + mm.StudName));
+		System.out.println(map);
+
+	}
+
+}
