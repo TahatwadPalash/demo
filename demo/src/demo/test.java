@@ -7,7 +7,7 @@ public class test {
 		System.out.println("heloo");
 
 		int i;
-		i = 5;
+		i = 7;
 		i = 6;
 		int h;
 		h = 0;
